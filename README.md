@@ -23,3 +23,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 17 | [Minimum Window Substring](17-minimum-window-substring) | Sliding window with need counts and a missing counter | O(m + n) |
 | 18 | [Sliding Window Maximum](18-sliding-window-maximum) | Sliding window with a monotonic deque | O(n) |
 | 19 | [Valid Parentheses](19-valid-parentheses) | Stack plus a map of bracket pairs | O(n) |
+| 20 | [Min Stack](20-min-stack) | Two stacks, the second holds the running minimum | O(1) per operation |
