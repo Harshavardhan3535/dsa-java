@@ -25,3 +25,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 19 | [Valid Parentheses](19-valid-parentheses) | Stack plus a map of bracket pairs | O(n) |
 | 20 | [Min Stack](20-min-stack) | Two stacks, the second holds the running minimum | O(1) per operation |
 | 21 | [Evaluate Reverse Polish Notation](21-evaluate-reverse-polish-notation) | Stack of numbers, operator pops two | O(n) |
+| 22 | [Generate Parentheses](22-generate-parentheses) | Recursion with two rules (open < n, close < open) | O(4^n / sqrt(n)) strings |
