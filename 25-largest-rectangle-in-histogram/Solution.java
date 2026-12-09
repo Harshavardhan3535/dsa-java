@@ -2,12 +2,32 @@ import java.util.*;
 
 class Solution {
 
-    // Method 1: my approach (previous and next smaller bar, stack of indexes)
+    // Method 1: my approach (stack of indexes, one loop plus a cleanup loop)
     public int largestRectangleArea(int[] heights) {
-        (paste your accepted code here)
+        int n = heights.length;
+        Deque<Integer> st = new ArrayDeque<>();
+        int maxArea = 0;
+
+        for (int i = 0; i < n; i++) {
+            while (!st.isEmpty() && heights[st.peek()] > heights[i]) {
+                int element = st.pop();
+                int nse = i;
+                int pse = st.isEmpty() ? -1 : st.peek();
+                maxArea = Math.max(maxArea, heights[element] * (nse - pse - 1));
+            }
+            st.push(i);
+        }
+
+        while (!st.isEmpty()) {
+            int nse = n;
+            int element = st.pop();
+            int pse = st.isEmpty() ? -1 : st.peek();
+            maxArea = Math.max(maxArea, heights[element] * (nse - pse - 1));
+        }
+        return maxArea;
     }
 
-    // Method 2: one pass, with a 0-height sentinel at i == n
+    // Method 2: one loop, with a 0-height sentinel at i == n
     public int largestRectangleArea2(int[] heights) {
         Stack<Integer> st = new Stack<>();
         int maxArea = 0;
