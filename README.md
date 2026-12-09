@@ -27,3 +27,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 21 | [Evaluate Reverse Polish Notation](21-evaluate-reverse-polish-notation) | Stack of numbers, operator pops two | O(n) |
 | 22 | [Generate Parentheses](22-generate-parentheses) | Recursion with two rules (open < n, close < open) | O(4^n / sqrt(n)) strings |
 | 24 | [Car Fleet](24-car-fleet) | sort + stack of arrival times | O(n log n) / O(n) |
+| 25 | [Largest Rectangle in Histogram](25-largest-rectangle-in-histogram) | monotonic stack, previous and next smaller bar | O(n) / O(n) |
