@@ -29,3 +29,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 24 | [Car Fleet](24-car-fleet) | sort + stack of arrival times | O(n log n) / O(n) |
 | 25 | [Largest Rectangle in Histogram](25-largest-rectangle-in-histogram) | monotonic stack, previous and next smaller bar | O(n) / O(n) |
 | 26 | [Binary Search](26-binary-search) | two pointers, halve the search range | O(log n) / O(1) |
+| 27 | [Search a 2D Matrix](27-search-a-2d-matrix) | binary search on flattened index (brute force as method 1) | O(log(m*n)) / O(1) |
