@@ -30,3 +30,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 25 | [Largest Rectangle in Histogram](25-largest-rectangle-in-histogram) | monotonic stack, previous and next smaller bar | O(n) / O(n) |
 | 26 | [Binary Search](26-binary-search) | two pointers, halve the search range | O(log n) / O(1) |
 | 27 | [Search a 2D Matrix](27-search-a-2d-matrix) | binary search on flattened index (brute force as method 1) | O(log(m*n)) / O(1) |
+| 28 | [Koko Eating Bananas](28-koko-eating-bananas) | binary search on speed (brute force as method 2) | O(n log max) / O(1) |
