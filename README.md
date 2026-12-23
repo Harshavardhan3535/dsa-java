@@ -32,3 +32,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 27 | [Search a 2D Matrix](27-search-a-2d-matrix) | binary search on flattened index (brute force as method 1) | O(log(m*n)) / O(1) |
 | 28 | [Koko Eating Bananas](28-koko-eating-bananas) | binary search on speed (brute force as method 2) | O(n log max) / O(1) |
 | 29 | [Find Minimum in Rotated Sorted Array](29-find-minimum-in-rotated-sorted-array) | binary search on the sorted half (two methods) | O(log n) / O(1) |
+| 30 | [Search in Rotated Sorted Array](30-search-in-rotated-sorted-array) | binary search on the sorted half (linear as method 2) | O(log n) / O(1) |
