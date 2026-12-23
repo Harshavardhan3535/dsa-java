@@ -33,3 +33,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 28 | [Koko Eating Bananas](28-koko-eating-bananas) | binary search on speed (brute force as method 2) | O(n log max) / O(1) |
 | 29 | [Find Minimum in Rotated Sorted Array](29-find-minimum-in-rotated-sorted-array) | binary search on the sorted half (two methods) | O(log n) / O(1) |
 | 30 | [Search in Rotated Sorted Array](30-search-in-rotated-sorted-array) | binary search on the sorted half (linear as method 2) | O(log n) / O(1) |
+| 31 | [Time Based Key-Value Store](31-time-based-key-value-store) | HashMap + binary search on timestamps (TreeMap and parallel lists as methods 2 and 3) | set O(1), get O(log n) |
