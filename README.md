@@ -35,3 +35,4 @@ My LeetCode practice in Java. I solve each problem on paper first, then code it,
 | 30 | [Search in Rotated Sorted Array](30-search-in-rotated-sorted-array) | binary search on the sorted half (linear as method 2) | O(log n) / O(1) |
 | 31 | [Time Based Key-Value Store](31-time-based-key-value-store) | HashMap + binary search on timestamps (TreeMap and parallel lists as methods 2 and 3) | set O(1), get O(log n) |
 | 32 | [Median of Two Sorted Arrays](32-median-of-two-sorted-arrays) | partition with binary search on the shorter array (merge and two pointers as methods 2 and 3) | O(log(min(m,n))) / O(1) |
+| 33 | [Reverse Linked List](33-reverse-linked-list) | iterative prev/temp/front (recursion and stack as methods 2 and 3) | O(n) / O(1) |
